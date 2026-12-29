@@ -19,7 +19,7 @@ spec:
       labels:
         app: bluegreen-app
       annotations:
-        app-version: "v1"
+        app-version: "v2"
 
     spec:
       containers:
@@ -44,7 +44,7 @@ spec:
       volumes:
         - name: html-content
           configMap:
-            name: bluegreen-page
+            name: bluegreen-page-v2
 
   strategy:
     blueGreen:
